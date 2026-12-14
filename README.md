@@ -50,29 +50,25 @@ I'm a student who enjoys exploring ideas, solving problems, and learning somethi
 
 ---
 
+
 ## 🌐 Me on Social Media
 
 <p align="center">
-
   <a href="https://github.com/MahdiJavanmard13">
     <img src="https://cdn.simpleicons.org/github/181717" width="55" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="https://www.duolingo.com/profile/MahdiJavanmard?via=share_profile_link">
     <img src="./assets/duolingo.webp" width="55" height="55" alt="Duolingo"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="https://ble.ir/CaptianMJ">
     <img src="./assets/bale.png" width="55" height="55" alt="Bale"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-
   <a href="https://shad.ir/Capitanmj">
     <img src="./assets/shad.webp" width="55" height="55" alt="Shad"/>
   </a>
-
 </p>
 
 ---
