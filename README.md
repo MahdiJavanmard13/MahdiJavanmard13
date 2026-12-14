@@ -1,4 +1,4 @@
-```html
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:003B73&height=210&section=header&text=MAHDI%20JAVANMARD&fontSize=38&fontColor=00E5FF&animation=fadeIn&fontAlignY=40&desc=STUDENT%20%7C%20SCIENCE%20%7C%20MATHEMATICS&descAlignY=65&descSize=15" width="100%" alt="Mahdi Javanmard neon blue banner" />
 </p>
@@ -48,22 +48,29 @@ I'm a student who enjoys exploring ideas, solving problems, and learning somethi
   <img src="https://img.shields.io/badge/TECHNOLOGY-003B73?style=flat-square" alt="Technology" />
 </p>
 
+---
+
 ## 🌐 Me on Social Media
 
 <p align="center">
   <a href="https://github.com/MahdiJavanmard13">
-    <img src="https://img.shields.io/badge/GitHub-MahdiJavanmard13-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://cdn.simpleicons.org/github/181717" width="40" alt="GitHub" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.duolingo.com/profile/MahdiJavanmard?via=share_profile_link">
-    <img src="https://img.shields.io/badge/Duolingo-MahdiJavanmard-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" alt="Duolingo" />
+    <img src="https://cdn.simpleicons.org/duolingo/58CC02" width="40" alt="Duolingo" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://ble.ir/CaptianMJ">
-    <img src="https://img.shields.io/badge/Bale-CaptianMJ-00A6E8?style=for-the-badge&logo=telegram&logoColor=white" alt="Bale" />
+    <img src="https://img.shields.io/badge/BALE-00A6E8?style=for-the-badge" alt="Bale" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://shad.ir/Capitanmj">
-    <img src="https://img.shields.io/badge/Shad-Capitanmj-0077B6?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Shad" />
+    <img src="https://img.shields.io/badge/SHAD-0077B6?style=for-the-badge" alt="Shad" />
   </a>
 </p>
+
+---
 
 ## 💡 My Motto
 
@@ -74,4 +81,3 @@ I'm a student who enjoys exploring ideas, solving problems, and learning somethi
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:003B73,100:050816&height=80&section=footer" width="100%" alt="Neon blue footer" />
 </p>
-```
