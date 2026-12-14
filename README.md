@@ -1,4 +1,4 @@
-
+```html
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:003B73&height=210&section=header&text=MAHDI%20JAVANMARD&fontSize=38&fontColor=00E5FF&animation=fadeIn&fontAlignY=40&desc=STUDENT%20%7C%20SCIENCE%20%7C%20MATHEMATICS&descAlignY=65&descSize=15" width="100%" alt="Mahdi Javanmard neon blue banner" />
 </p>
@@ -35,25 +35,4 @@ I'm a student who enjoys exploring ideas, solving problems, and learning somethi
 - 📚 Strengthen my mathematical and scientific knowledge.
 - 🧠 Improve my critical thinking and problem-solving skills.
 - 🏆 Prepare for future academic competitions.
-- 🤖 Learn programming and build useful projects.
-- 🚀 Turn my ideas into real creations.
-
-## 🧪 My Interests
-
-<p>
-  <img src="https://img.shields.io/badge/MATHEMATICS-00E5FF?style=flat-square" alt="Mathematics" />
-  <img src="https://img.shields.io/badge/SCIENCE-00BFFF?style=flat-square" alt="Science" />
-  <img src="https://img.shields.io/badge/LANGUAGES-168BFF?style=flat-square" alt="Languages" />
-  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-005B96?style=flat-square" alt="Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/TECHNOLOGY-003B73?style=flat-square" alt="Technology" />
-</p>
-
-## 💡 My Motto
-
-<p align="center">
-  <strong>Be curious. Keep learning. Build the future.</strong>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:003B73,100:050816&height=80&section=footer" width="100%" alt="Neon blue footer" />
-</p>
+- 🤖 Learn programming and build useful projects
